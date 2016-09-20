@@ -4,6 +4,6 @@
 
 ### Week 1 (September 15 - 21, 2016)
 
--- Completed setting up a github repo for the project.
--- Consulted the course instructor to get started with understanding of [BLUE](http://www.thefengs.com/wuchang/blue/CSE-TR-387-99.pdf).
--- Gone through getting started of ns-3.
+- Completed setting up a github repo for the project.
+- Consulted the course instructor to get started with understanding of [BLUE](http://www.thefengs.com/wuchang/blue/CSE-TR-387-99.pdf).
+- Gone through getting started of ns-3.
