@@ -7,3 +7,6 @@
 - Completed setting up a github repo for the project.
 - Consulted the course instructor to get started with understanding of [BLUE](http://www.thefengs.com/wuchang/blue/CSE-TR-387-99.pdf).
 - Gone through getting started of ns-3.
+- Successfully installed, initialised and configured git in the local machines.
+- Updated the local repository with ns-3 source code.
+- Synchronised the remote github repository with the local repository.
