@@ -10,3 +10,10 @@
 - Successfully installed, initialised and configured git in the local machines.
 - Updated the local repository with ns-3 source code.
 - Synchronised the remote github repository with the local repository.
+
+### Week 2 (September 22 - 28, 2016)
+
+- Started reading paper on BLUE.
+- Made a survey document based on paper reading and shared with course instructor.
+- Started studying various component required for BLUE.
+- Made a component document and shared with course instructor.
