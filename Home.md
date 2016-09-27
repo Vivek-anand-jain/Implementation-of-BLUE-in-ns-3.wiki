@@ -13,6 +13,7 @@
 
 ### Week 2 (September 22 - 28, 2016)
 
+- Studied how to compile and run programs on ns-3
 - Started reading paper on BLUE.
 - Made a survey document based on paper reading and shared with course instructor.
 - Started studying various component required for BLUE.
