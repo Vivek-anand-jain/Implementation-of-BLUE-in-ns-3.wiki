@@ -18,3 +18,4 @@
 - Made a survey document based on paper reading and shared with course instructor.
 - Started studying various component required for BLUE.
 - Made a component document and shared with course instructor.
+- pushed initial header and cc file for blue.
