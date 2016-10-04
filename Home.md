@@ -19,3 +19,7 @@
 - Started studying various component required for BLUE.
 - Made a component document and shared with course instructor.
 - pushed initial header and cc file for blue.
+
+### Week 3 (September 29 - October 5, 2016)
+
+- pushed updated header and cc file for blue.
