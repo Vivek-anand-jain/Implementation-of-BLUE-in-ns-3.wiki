@@ -23,3 +23,7 @@
 ### Week 3 (September 29 - October 5, 2016)
 
 - pushed updated header and cc file for blue.
+
+### Week 4 (October 6 -October 12, 2016)
+
+- Modified cc file.
