@@ -24,6 +24,13 @@
 
 - pushed updated header and cc file for blue.
 
-### Week 4 (October 6 -October 12, 2016)
+### Week 4 (October 6 - October 12, 2016)
 
 - Modified cc file.
+
+### Week 5 (October 13 - October 19,2016)
+
+
+- Aligned code according to ns-2.
+- Added blue.rst file.
+
