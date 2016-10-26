@@ -37,5 +37,6 @@
 ### Week 6 (October 20 - October 26,2016)
 
 - Modified cc and h file.
+- Created test-suite for blue.
 
 
