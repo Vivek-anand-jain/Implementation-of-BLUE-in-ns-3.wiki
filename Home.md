@@ -34,3 +34,8 @@
 - Aligned code according to ns-2.
 - Added blue.rst file.
 
+### Week 6 (October 20 - October 26,2016)
+
+- Modified cc and h file.
+
+
