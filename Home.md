@@ -39,4 +39,8 @@
 - Modified cc and h file.
 - Created test-suite for blue.
 
+### week 7 (October 27 - November 2,2016)
 
+- Resolved issue 6 and 8.
+- Added one atribute (hold time) to set.
+- Updated InitializeParam().
