@@ -28,19 +28,41 @@
 
 - Modified cc file.
 
-### Week 5 (October 13 - October 19,2016)
+### Week 5 (October 13 - October 19, 2016)
 
 
 - Aligned code according to ns-2.
-- Added blue.rst file.
 
-### Week 6 (October 20 - October 26,2016)
+### Week 6 (October 20 - October 26, 2016)
 
 - Modified cc and h file.
 - Created test-suite for blue.
 
-### week 7 (October 27 - November 2,2016)
+### week 7 (October 27 - November 2, 2016)
 
 - Resolved issue 6 and 8.
-- Added one atribute (hold time) to set.
-- Updated InitializeParam().
+- Added one attribute (hold time) to set.
+
+### week 8 (November 3 - November 9, 2016)
+- 
+### week 9 (November 10 - November 16, 2016)
+- Modified code to match with paper
+- Added new test-cases
+- Added new example for BLUE
+- Rectified the bugs found in the code and test cases.
+- Ran test.py and verified that BLUE does not affect the existing ns-3 code.
+- Successfully completed our project.
+
+## Summary
+Successfully completed the implementation of BLUE in ns-3.
+
+### List of files modified:
+- `src/traffic-control/examples/wscript`
+- `src/traffic-control/wscript`
+
+### List of files newly added:
+- `src/traffic-control/model/blue-queue-disc.cc`
+- `src/traffic-control/model/blue-queue-disc.h`
+- `src/traffic-control/test/pfifo-vs-blue.cc`
+- `src/traffic-control/doc/blue.rst`
+- `src/traffic-control/test/blue-queue-disc-test-suite.cc`
