@@ -44,7 +44,7 @@
 - Added one attribute (hold time) to set.
 
 ### week 8 (November 3 - November 9, 2016)
-- 
+
 ### week 9 (November 10 - November 16, 2016)
 - Modified code to match with paper
 - Added new test-cases
