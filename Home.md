@@ -30,7 +30,6 @@
 
 ### Week 5 (October 13 - October 19, 2016)
 
-
 - Aligned code according to ns-2.
 
 ### Week 6 (October 20 - October 26, 2016)
@@ -44,6 +43,8 @@
 - Added one attribute (hold time) to set.
 
 ### Week 8 (November 3 - November 9, 2016)
+
+- Resolved issues arised by Ankit 
 
 ### Week 9 (November 10 - November 16, 2016)
 - Modified code to match with paper
