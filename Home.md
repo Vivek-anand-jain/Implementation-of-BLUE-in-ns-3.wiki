@@ -38,14 +38,14 @@
 - Modified cc and h file.
 - Created test-suite for blue.
 
-### week 7 (October 27 - November 2, 2016)
+### Week 7 (October 27 - November 2, 2016)
 
 - Resolved issue 6 and 8.
 - Added one attribute (hold time) to set.
 
-### week 8 (November 3 - November 9, 2016)
+### Week 8 (November 3 - November 9, 2016)
 
-### week 9 (November 10 - November 16, 2016)
+### Week 9 (November 10 - November 16, 2016)
 - Modified code to match with paper
 - Added new test-cases
 - Added new example for BLUE
