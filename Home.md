@@ -48,7 +48,7 @@
 
 ### Week 9 (November 10 - November 16, 2016)
 - Modified code to match with paper
-- Added new test-cases
+- Added new test-suite
 - Added new example for BLUE
 - Rectified the bugs found in the code and test cases.
 - Ran test.py and verified that BLUE does not affect the existing ns-3 code.
