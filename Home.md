@@ -64,6 +64,6 @@ Successfully completed the implementation of BLUE in ns-3.
 ### List of files newly added:
 - `src/traffic-control/model/blue-queue-disc.cc`
 - `src/traffic-control/model/blue-queue-disc.h`
-- `src/traffic-control/example/pfifo-vs-blue.cc`
+- `src/traffic-control/examples/pfifo-vs-blue.cc`
 - `src/traffic-control/doc/blue.rst`
 - `src/traffic-control/test/blue-queue-disc-test-suite.cc`
